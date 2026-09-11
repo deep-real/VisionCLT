@@ -1,8 +1,8 @@
-# [ECCV'26 Oral] World Knowledge” in the Weights: Reading Concept Circuits of Vision Transformers
+# [ECCV'26 Oral] "World Knowledge" in the Weights: Reading Concept Circuits of Vision Transformers
 
 [[Paper](https://arxiv.org/pdf/2609.09055)] [[Video](https://www.youtube.com/watch?v=EbJooSGQbtY)] [[DeepREAL Lab](https://deep-real.github.io/)]
 
-This repository holds the Pytorch implementation of [Inside the Visual Mind: Neuroscience-Motivated Concept Circuits for Interpreting and Steering Vision Transformers](https://arxiv.org/pdf/2609.09055) by [Yanlin Chen](https://yanlinchen.org), [Tang Li](https://tangli0305.github.io/) and [Xi Peng](https://deep-real.github.io/dr_xipeng.html).
+This repository holds the Pytorch implementation of ["World Knowledge" in the Weights: Reading Concept Circuits of Vision Transformers](https://arxiv.org/pdf/2609.09055) by [Yanlin Chen](https://yanlinchen.org), [Tang Li](https://tangli0305.github.io/) and [Xi Peng](https://deep-real.github.io/dr_xipeng.html).
 If you find our paper and code useful in your research, please consider citing:
 
 ```
